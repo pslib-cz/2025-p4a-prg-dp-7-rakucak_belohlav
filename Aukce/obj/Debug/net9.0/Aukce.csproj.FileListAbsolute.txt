@@ -1,0 +1,14 @@
+C:\Users\jirik\Source\Repos\2025-p4a-prg-dp-7-rakucak_belohlav\Aukce\bin\Debug\net9.0\Aukce.exe
+C:\Users\jirik\Source\Repos\2025-p4a-prg-dp-7-rakucak_belohlav\Aukce\bin\Debug\net9.0\Aukce.deps.json
+C:\Users\jirik\Source\Repos\2025-p4a-prg-dp-7-rakucak_belohlav\Aukce\bin\Debug\net9.0\Aukce.runtimeconfig.json
+C:\Users\jirik\Source\Repos\2025-p4a-prg-dp-7-rakucak_belohlav\Aukce\bin\Debug\net9.0\Aukce.dll
+C:\Users\jirik\Source\Repos\2025-p4a-prg-dp-7-rakucak_belohlav\Aukce\bin\Debug\net9.0\Aukce.pdb
+C:\Users\jirik\Source\Repos\2025-p4a-prg-dp-7-rakucak_belohlav\Aukce\obj\Debug\net9.0\Aukce.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jirik\Source\Repos\2025-p4a-prg-dp-7-rakucak_belohlav\Aukce\obj\Debug\net9.0\Aukce.AssemblyInfoInputs.cache
+C:\Users\jirik\Source\Repos\2025-p4a-prg-dp-7-rakucak_belohlav\Aukce\obj\Debug\net9.0\Aukce.AssemblyInfo.cs
+C:\Users\jirik\Source\Repos\2025-p4a-prg-dp-7-rakucak_belohlav\Aukce\obj\Debug\net9.0\Aukce.csproj.CoreCompileInputs.cache
+C:\Users\jirik\Source\Repos\2025-p4a-prg-dp-7-rakucak_belohlav\Aukce\obj\Debug\net9.0\Aukce.dll
+C:\Users\jirik\Source\Repos\2025-p4a-prg-dp-7-rakucak_belohlav\Aukce\obj\Debug\net9.0\refint\Aukce.dll
+C:\Users\jirik\Source\Repos\2025-p4a-prg-dp-7-rakucak_belohlav\Aukce\obj\Debug\net9.0\Aukce.pdb
+C:\Users\jirik\Source\Repos\2025-p4a-prg-dp-7-rakucak_belohlav\Aukce\obj\Debug\net9.0\Aukce.genruntimeconfig.cache
+C:\Users\jirik\Source\Repos\2025-p4a-prg-dp-7-rakucak_belohlav\Aukce\obj\Debug\net9.0\ref\Aukce.dll
